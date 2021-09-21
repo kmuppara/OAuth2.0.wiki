@@ -25,9 +25,10 @@ http://localhost:8081/login?code=<AUTHORIZATION_CODE>
 10. In the resource server response you will see the customer object name and email details.
 
 Note: 
-1. Junits test cases have been written for CustomerController and CustomerService classes but could not able to test due to time and system constraint.
-2. Tested the application in local but could not able to deploy API to docker due to restricted system access.
-3. I have given access to daiciamuser@gmail.com.
+1. GlobalExceptionHandler has been configured to handle any exceptions in the API.
+2. Junits test cases have been written for CustomerController and CustomerService classes but could not able to test due to time and system constraint.
+3. Tested the application in local but could not able to deploy API to docker due to restricted system access.
+4. I have given access to daiciamuser@gmail.com.
 
 Please let me know if any queries.
      
